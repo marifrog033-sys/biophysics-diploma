@@ -9,3 +9,16 @@ __pycache__/
 .DS_Store
 
 desktop.ini
+
+# Research outputs: exclude intermediate predictions and trained models
+*.joblib
+**/unlabeled_predictions.xlsx
+**/cross_validation_predictions.xlsx
+**/misclassified_topics.xlsx
+**/predictions_*.xlsx
+
+# Expert annotation workbooks
+expert_annotation_pilot_100.xlsx
+expert_annotation_pilot_100_updated.xlsx
+**/expert_annotation_pilot_100_second.xlsx
+**/expert_annotation_all_100_topics.xlsx
